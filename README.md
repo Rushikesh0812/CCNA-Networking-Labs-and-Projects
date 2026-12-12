@@ -57,7 +57,7 @@ For each lab, document:
 
 ## Author
 
-Rishikesh Sarkate
+Rushikesh Sarkate
 
 Electronics and Telecommunication Graduate
 
