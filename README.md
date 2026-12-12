@@ -56,6 +56,20 @@ For each lab, document:
 - Never publish passwords, private keys or personal credentials.
 
 ## Author
-**Name:** Add your preferred professional name here.  
-**GitHub:** Add your GitHub profile URL here.  
+
+Rishikesh Sarkate
+
+Electronics and Telecommunication Graduate
+
+### Technical Skills
+- Cisco Networking
+- CCNA
+- Cisco Packet Tracer
+- Routing and Switching
+- RIP, EIGRP, OSPF
+- NAT and ACL
+- Network Troubleshooting
+
+### Career Interest
+Network Engineer | NOC Engineer | Cloud Support Engineer
 **Focus:** CCNA Networking | Routing and Switching | Cisco Packet Tracer
